@@ -1,0 +1,7 @@
+# depslib dependency file v1.0
+1782315258 source:c:\users\this pc\desktop\assignment oop\print armstrong number in a range\main.c
+	<stdio.h>
+	<stdlib.h>
+	<stdio.h>
+	<math.h>
+
